@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (regenerated)
+data/*.npy
+data/*.csv
+data/*.pkl
+
+# Models (regenerated)
+models/*.pt
+models/*.pth
+
+# OS
+.DS_Store
+Thumbs.db
